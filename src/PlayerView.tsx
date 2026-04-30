@@ -25,7 +25,7 @@ const PlayerView = ({
   if (playerView >= totalViews) {
     return (
       <div className="view-container">
-        <h1>Wszyscy znają swoje role!</h1>
+        <h1 style={{ textAlign: "center" }}>Wszyscy znają swoje role!</h1>
         <p>Czas rozpocząć dyskusję.</p>
         <button
           onClick={() => {
